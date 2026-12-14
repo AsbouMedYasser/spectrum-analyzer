@@ -23,3 +23,7 @@ The program is unsigned, so Windows SmartScreen may show a warning.
   that support high sample rates.
 - Most speakers cannot reproduce ultrasonic tones.
 - Pink noise may be slightly less accurate than before.
+## Authors
+- [@AsbouMedYasser](https://github.com/AsbouMedYasser)
+- [@anasmaazil](https://github.com/anasmaazil)
+- [@diaesebaielfassi](https://github.com/diaesebaielfassi)
